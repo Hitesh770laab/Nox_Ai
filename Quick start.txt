@@ -1,0 +1,77 @@
+NOX DOCK 1.2.0   /   WINDOWS x64
+================================
+
+1. In File Explorer, right-click the downloaded ZIP and choose Extract All.
+2. Open the extracted Nox folder. Keep NoxDock.exe, Engine and Licenses together.
+3. Double-click NoxDock.exe. Click the eyes at the top center of your primary
+   screen or press Ctrl + Alt + Space. The fallback shortcut is Ctrl + Alt + N.
+
+Nox runs as a regular user. To create a desktop shortcut, right-click NoxDock.exe
+and choose Show more options > Send to > Desktop (create shortcut).
+
+Use Windows 10 or 11 on an x64 PC with .NET Framework 4.8 or later. Allow about
+1.2 GB for the extracted folder, plus space for the ZIP. The AI runs on the CPU.
+If Windows reports a missing MSVCP140 or VCRUNTIME140 file, install Microsoft's
+Visual C++ v14 Redistributable for x64 and reopen Nox.
+https://aka.ms/vc14/vc_redist.x64.exe
+
+Open the dock
+-------------
+Click the eyes or use the shortcut above. Click outside the panel or its up
+arrow to tuck it away. Use the tray icon near the clock to reopen a hidden
+dock, open Settings or quit. The default is to hide for full-screen apps.
+The tab uses screen space under the camera. It never needs webcam access.
+
+Shortcuts
+---------
+Ctrl + Alt + K    Open Quick Actions, also available from the magnifying glass.
+Ctrl + Alt + X    Add selected text from another app to an editable draft.
+Ctrl + Alt + V    Hold to dictate after enabling Push-to-talk in Settings.
+Enter             Send your message.
+Shift + Enter     Add a line to the message.
+
+Some applications reserve global shortcuts. If selection is unavailable,
+copy the text, then choose Paste clipboard to chat in Quick Actions.
+
+Local chat
+----------
+Nox, Byte and Echo use the same small offline Qwen model. Each profile has its
+own instructions, drafts and chats. Replies run one at a time. Purple eyes
+mean a reply is in progress. A mint dot signals a new reply. The pink square
+stops generation. Use PC status or /status for a live Windows snapshot.
+
+Use the pencil in Agents to edit a profile. Choose Workspaces in Quick Actions
+to save a project folder, preferred agent and project instructions. You can
+ask a follow-up if a reply reaches the 512-token limit. Check important facts.
+
+Optional tools
+--------------
+Push-to-talk uses your default microphone during dictation and a Windows
+desktop speech recognizer. Review the resulting draft and press Enter to send.
+To skip mascot movement, enable Quiet mode.
+
+The Codex and Claude buttons launch separately installed command-line apps.
+A direct launch opens the current project folder. Hand off a task passes the
+preview text, including any selected workspace instructions, as an argument
+to the external tool. That tool may require sign-in and internet access.
+
+Notes, timers and games
+-----------------------
+Use Quick Actions for notes, checklists, reminders, timers and saved PC games.
+Reminders are checked while Nox is running. Missed reminders appear on restart.
+To track playtime through a launcher, choose the game's own executable too.
+
+In Arcade, line up four mint circles in Pulse Grid. In Orbit Rally, move with
+the mouse, A/D or the arrow keys and reach five points first. Space pauses
+or resumes play. Hiding the panel pauses both games.
+
+Data and removal
+----------------
+Chat history starts off. Enable Remember chats to save completed messages.
+Windows protects profiles, settings, notes, workspaces, reminders and game
+data for your Windows account in %LOCALAPPDATA%\NoxDock\profiles.dat.
+The default project folder is %LOCALAPPDATA%\NoxDock\Workspace.
+
+Quit from the tray before moving or removing the extracted Nox folder.
+Your local data stays in the account folder. Check Workspace for projects
+before clearing local data. See THIRD-PARTY.md and Licenses for attribution.

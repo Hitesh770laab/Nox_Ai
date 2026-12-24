@@ -1,0 +1,29 @@
+# Generated apps, runtime assets, packages and local test runs
+/build/
+/dist/
+/work/
+/outputs/
+Engine/
+bin/
+obj/
+*.gguf
+*.exe
+*.dll
+*.pdb
+*.zip
+*.part
+*.tmp
+*.log
+
+# Local preferences, workspaces, and editor files
+profiles.dat*
+Workspace/
+.env
+.env.*
+*.user
+*.suo
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

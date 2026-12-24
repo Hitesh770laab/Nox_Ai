@@ -1,0 +1,21 @@
+llama.cpp b13702  /  Additional upstream notices
+
+This directory collects license files and embedded license statements from
+the source revision for the Windows CPU build. Each path below is relative to
+https://github.com/ggml-org/llama.cpp/blob/b13702/
+
+Upstream license files
+
+cpp-httplib.txt       vendor/cpp-httplib/LICENSE
+jsonhpp.txt           licenses/LICENSE-jsonhpp
+rotate-bits.txt       vendor/hash/rotate-bits/LICENSE.md
+sha256.txt            vendor/hash/sha256/LICENSE
+wuffs.txt             vendor/wuffs/LICENSE
+xxhash.txt            vendor/hash/xxhash/LICENSE
+
+Embedded license statements extracted from upstream sources
+
+llamafile-sgemm.txt   ggml/src/ggml-cpu/llamafile/sgemm.cpp
+miniaudio.txt         vendor/miniaudio/miniaudio.h
+sha1.txt              vendor/hash/sha1/sha1.c
+sheredom-subprocess.txt  vendor/sheredom/subprocess.h
